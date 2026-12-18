@@ -42,10 +42,8 @@
     .logo_div{
         text-align: center;  
         font-size: 30px;
-        border: 2px solid red;
     }
     .createAcc{
-        border:2px solid blue;
         text-align: center;
         margin: 10px 0px 30px 0px;
     }
