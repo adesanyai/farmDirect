@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | FarmDirect</title>
+
+    <link rel="shortcut icon" href="./images/farmdirect-favicon-64.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="./CSS/contact.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="./JS/helpers.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site_header">
+        <nav class="navbar navbar-expand-md bg-body-tertiary">
+            <div class="container">
+
+                <a class="navbar-brand" href="./index.html">
+                    <img src="./images/farmdirect-logo.png" alt="FarmDirect" class="site_logo">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav ms-auto align-items-md-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./howitworks.html">How it works</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./loginpage.html">Log in</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./getstarted.html">Get Started</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- PAGE INTRODUCTION -->
+    <section class="contact_hero text-center">
+        <div class="container">
+            <p class="text-uppercase fw-bold">We're here to help</p>
+            <h1>Get in Touch</h1>
+            <p>
+                Have a question, suggestion or need assistance?
+                Send us a message using the form below.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact_section">
+        <div class="container">
+
+            <div class="row g-5 align-items-start">
+
+                <!-- CONTACT INFORMATION -->
+                <div class="col-lg-5 contact_info_col">
+
+                    <h2>Let's Talk</h2>
+
+                    <p>
+                        Whether you're a farmer looking to reach more customers
+                        or a buyer searching for fresh produce, we're happy to
+                        hear from you.
+                    </p>
+
+                    <div class="contact_info_item">
+                        <div class="contact_icon">
+                            <i class="bi bi-chat-dots"></i>
+                        </div>
+
+                        <div>
+                            <h6>Send us a message</h6>
+                            <small>Use the contact form to share your enquiry.</small>
+                        </div>
+                    </div>
+
+                    <div class="contact_info_item">
+                        <div class="contact_icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+
+                        <div>
+                            <h6>Farmers and buyers</h6>
+                            <small>We're building a better connection between both.</small>
+                        </div>
+                    </div>
+
+                    <div class="contact_info_item">
+                        <div class="contact_icon">
+                            <i class="bi bi-lightbulb"></i>
+                        </div>
+
+                        <div>
+                            <h6>Feedback and suggestions</h6>
+                            <small>Your feedback helps us improve FarmDirect.</small>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- CONTACT FORM -->
+                <div class="col-lg-7">
+
+                    <form class="contact_form" id="contactForm" novalidate>
+
+                        <h3 class="mb-4">Send a Message</h3>
+
+                        <div class="mb-3">
+                            <label for="contactName" class="form-label">Full name</label>
+
+                            <input type="text" class="form-control" id="contactName"
+                                placeholder="Enter your full name">
+
+                            <small class="contactNameError contact_error"></small>
+                        </div>
+
+
+                        <div class="mb-3">
+                            <label for="contactEmail" class="form-label">Email address</label>
+
+                            <input type="email" class="form-control" id="contactEmail"
+                                placeholder="Enter your email address">
+
+                            <small class="contactEmailError contact_error"></small>
+                        </div>
+
+
+                        <div class="mb-3">
+                            <label for="contactSubject" class="form-label">What is your enquiry about?</label>
+
+                            <select class="form-select" id="contactSubject">
+                                <option value="">Choose a topic</option>
+                                <option value="General enquiry">General enquiry</option>
+                                <option value="Account support">Account support</option>
+                                <option value="Buying on FarmDirect">Buying on FarmDirect</option>
+                                <option value="Selling on FarmDirect">Selling on FarmDirect</option>
+                                <option value="Feedback or suggestion">Feedback or suggestion</option>
+                                <option value="Other">Other</option>
+                            </select>
+
+                            <small class="contactSubjectError contact_error"></small>
+                        </div>
+
+
+                        <div class="mb-3">
+                            <label for="contactMessage" class="form-label">Your message</label>
+
+                            <textarea class="form-control" id="contactMessage" rows="5"
+                                placeholder="Write your message here..."></textarea>
+
+                            <small class="contactMessageError contact_error"></small>
+                        </div>
+
+
+                        <button type="submit" class="btn btn-primary fw-bold px-4">
+                            Send Message
+                            <i class="bi bi-send ms-1"></i>
+                        </button>
+
+                        <small class="contactSuccess"></small>
+
+                        <p class="local_message_notice mt-3">
+                            <i class="bi bi-info-circle me-1"></i>
+                            This demonstration form saves messages in this browser only.
+                            It does not send emails or notify the FarmDirect team.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6">
+                    <img src="./images/farmdirect-logo.png" alt="FarmDirect" class="site_logo mb-3">
+
+                    <p>
+                        Connecting farmers and buyers through a simpler,
+                        more accessible marketplace for fresh produce.
+                    </p>
+                </div>
+
+
+                <div class="col-lg-2 col-md-6">
+                    <h6>Quick Links</h6>
+
+                    <a href="./index.html">Home</a>
+                    <a href="./howitworks.html">How it works</a>
+                    <a href="./marketplace.html">Marketplace</a>
+                </div>
+
+
+                <div class="col-lg-3 col-md-6">
+                    <h6>Support</h6>
+
+                    <a href="./contact.html">Contact us</a>
+                    <a href="./faq.html">FAQ</a>
+                    <a href="./privacy.html">Privacy policy</a>
+                </div>
+
+
+                <div class="col-lg-3 col-md-6">
+                    <h6>Get Started</h6>
+
+                    <a href="./loginpage.html">Log in</a>
+                    <a href="./getstarted.html">Create an account</a>
+                </div>
+
+            </div>
+
+
+            <div class="footer_bottom">
+                <p class="mb-0">
+                    &copy; <span id="currentYear"></span> FarmDirect. All rights reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src="./JS/contact.js"></script>
+
+</body>
+</html>

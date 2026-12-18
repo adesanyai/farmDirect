@@ -1,0 +1,219 @@
+
+    *{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+    img{
+        width: 190px;
+    }
+    .site_header{
+    border-bottom: 1px solid grey;
+    }
+    .site_header .site_logo{
+        width: 190px;
+    }
+    .site_header .nav-link{
+        color: #212529;
+        font-weight: bold;
+    }
+    .site_header .nav-link:hover,
+    .site_header .nav-link.active{
+        color: rgb(85, 145, 85);
+    }
+    .site_header .btn{
+        font-weight: bold;
+        white-space: nowrap;
+    }
+    .site_header .navbar-nav{
+        gap: 0.5rem;
+    }
+    section{
+        background-color:rgb(237, 255, 237);
+        padding: 50px;
+    }
+    .row1{
+        background-color: white;
+        padding: 0px 20px 20px 20px;
+        border: 1px solid grey;
+        border-radius: 20px;
+
+    }
+    .btns{
+        width: 43%;
+
+    }
+
+    /* ---- role cards ---- */
+    .role_card{
+        border: 2px solid rgb(225, 240, 225);
+        border-radius: 16px;
+        padding: 30px 25px;
+        text-align: center;
+        height: 100%;
+        background-color: #fff;
+    }
+    .role_card.farmer_card:hover{
+        border-color: rgb(85, 145, 85);
+    }
+    .role_card.buyer_card:hover{
+        border-color: #0d6efd;
+    }
+    .role_icon{
+        width: 65px;
+        height: 65px;
+        margin: 0 auto 15px auto;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.8rem;
+    }
+    .farmer_card .role_icon{
+        background-color: rgb(221, 255, 221);
+        color: rgb(85, 145, 85);
+    }
+    .buyer_card .role_icon{
+        background-color: rgb(221, 235, 255);
+        color: #0d6efd;
+    }
+    .role_card h5{
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+    .role_card p{
+        color: grey;
+        font-size: 14px;
+        margin-bottom: 20px;
+        min-height: 65px;
+    }
+
+    /* ---- login link ---- */
+    .login_link{
+        text-align: center;
+        margin-top: 20px;
+        font-size: 14px;
+        color: grey;
+    }
+    .login_link a{
+        color: rgb(85, 145, 85);
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    /* ---- benefits row ---- */
+    .benefits_row{
+        max-width: 900px;
+        margin: 40px auto 0px auto;
+        padding: 0px 20px;
+    }
+    .benefit_item{
+        text-align: center;
+        padding: 15px;
+    }
+    .benefit_item i{
+        font-size: 1.5rem;
+        color: rgb(85, 145, 85);
+        margin-bottom: 8px;
+        display: block;
+    }
+    .benefit_item small{
+        color: grey;
+    }
+
+    /* ---- footer ---- */
+    footer{
+        background-color: rgb(30, 50, 30);
+        color: rgb(200, 220, 200);
+        padding: 60px 90px 20px 90px;
+    }
+    footer h6{
+        color: #fff;
+        margin-bottom: 15px;
+    }
+    footer a{
+        color: rgb(200, 220, 200);
+        text-decoration: none;
+        display: block;
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+    footer a:hover{
+        color: #fff;
+    }
+    .footer_bottom{
+        border-top: 1px solid rgb(60, 80, 60);
+        margin-top: 30px;
+        padding-top: 20px;
+        text-align: center;
+        font-size: 13px;
+    }
+    .footer_social i{
+        font-size: 1.2rem;
+        margin-right: 15px;
+        color: rgb(200, 220, 200);
+    }
+    /* MEDIAQUERY */
+
+    /* large screen */
+    @media (min-width:992px){
+        .site_header .navbar-nav{
+            gap: 1rem;
+        }
+}
+    /* medium screen */
+    @media (max-width:768px)and (max-width:991.98px){
+        section{
+            padding:90px ;
+        }
+        .btns{
+            width: 35%;
+            margin:0px ;
+        }
+        .site_header .site_logo{
+        width: 140px;
+        }
+        .site_header .nav-link{
+            font-size: 0.95rem;
+            padding: 0.4rem 0.4rem;
+        }
+        .site_header .btn{
+            font-size: 0.9rem;
+            padding: 0.3rem 0.7rem;
+        }
+        .site_header .navbar-nav{
+            gap: 0.3rem;
+        }
+
+        }
+    /* small screen */
+    @media (max-width:767.98px) {
+        section{
+            padding:50px ;
+        }
+        .btns{
+            width: 70%;
+            margin:0px ;
+        }
+        .site_header .site_logo{
+            width: 150px;
+        }
+        .site_header .navbar-nav{
+            padding: 15px 0;
+            text-align: center;
+        }
+        .site_header .nav-item .btn{
+            width: 100%;
+        }
+        .role_card{
+            margin-bottom: 20px;
+        }
+        footer{
+            padding: 40px 25px 20px 25px;
+            text-align: center;
+        }
+        footer a{
+            display: inline-block;
+            margin: 0 8px 8px 8px;
+        }
+    }

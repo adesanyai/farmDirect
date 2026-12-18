@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace - FarmDirect</title>
+    <link rel="shortcut icon" href="./images/farmdirect-favicon-64.png" type="image/x-icon">
+    <link rel="stylesheet" href="./CSS/marketplace.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js
+    "></script>
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="./JS/helpers.js"></script>
+</head>
+
+<body>
+   <header class="site_header">
+    <nav class="navbar navbar-expand-md bg-body-tertiary">
+        <div class="container">
+
+            <a class="navbar-brand" href="./index.html">
+                <img src="./images/farmdirect-logo.png" alt="FarmDirect" class="site_logo">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto align-items-md-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./howitworks.html">How it works</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-outline-success" href="./loginpage.html">Log in</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-success" href="./getstarted.html">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+ 
+    <div class="mkt_hero">
+        <h1 class="mkt_hero_h1">Marketplace</h1>
+        <p class="mkt_hero_p">Browse fresh produce listed directly by farmers near you</p>
+ 
+        <div class="mkt_searchbar">
+            <div class="input-group">
+                <input type="text" class="form-control" placeholder="Search tomatoes, eggs, dairy...">
+                <button class="btn btn-success" type="button">
+                    <i class="bi bi-search"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+ 
+    <div class="mkt_categories">
+        <div class="mkt_chip active">All</div>
+        <div class="mkt_chip">Vegetables</div>
+        <div class="mkt_chip">Fruits</div>
+        <div class="mkt_chip">Dairy</div>
+        <div class="mkt_chip">Eggs &amp; poultry</div>
+        <div class="mkt_chip">Grains</div>
+        <div class="mkt_chip">Meat</div>
+    </div>
+ 
+    <div class="mkt_main">
+        <div class="row">
+ 
+            <div class="col-lg-3 col-md-4">
+                <div class="mkt_filter_box">
+                    <h6><i class="bi bi-funnel"></i> Filters</h6>
+ 
+                    <div style="margin-bottom: 18px;">
+                        <label class="mkt_filter_label">Location</label>
+                        <input type="text" class="form-control form-control-sm" placeholder="City or region">
+                    </div>
+ 
+                    <div style="margin-bottom: 18px;">
+                        <label class="mkt_filter_label">Product type</label>
+                        <select class="form-select form-select-sm">
+                            <option>All types</option>
+                            <option>Vegetables</option>
+                            <option>Fruits</option>
+                            <option>Dairy</option>
+                            <option>Eggs &amp; poultry</option>
+                            <option>Grains</option>
+                            <option>Meat</option>
+                        </select>
+                    </div>
+ 
+                    <div style="margin-bottom: 18px;">
+                        <label class="mkt_filter_label">Max price</label>
+                        <input type="range" class="form-range">
+                    </div>
+ 
+                    <div style="margin-bottom: 18px;">
+                        <label class="mkt_filter_label">Availability</label>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="inStockOnly">
+                            <label class="form-check-label" for="inStockOnly" style="font-size: 14px;">
+                                In stock only
+                            </label>
+                        </div>
+                    </div>
+ 
+                    <button class="btn btn-success w-100">Apply filters</button>
+                    <button class="btn btn-outline-secondary w-100 mt-2">Reset</button>
+                </div>
+            </div>
+ 
+            <div class="col-lg-9 col-md-8">
+ 
+                <div class="mkt_results_bar">
+                    <span class="mkt_results_count">Showing 6 listings</span>
+                    <select class="form-select form-select-sm" style="width: auto;">
+                        <option>Sort: Newest</option>
+                        <option>Sort: Price - low to high</option>
+                        <option>Sort: Price - high to low</option>
+                        <option>Sort: Nearest</option>
+                    </select>
+                </div>
+ 
+                <div class="row" id="listingsGrid">
+ 
+                    <div class="col-lg-4 col-md-6">
+                        <div class="listing_card">
+                            <div class="listing_img">
+                                <span class="listing_badge">In stock</span>
+                                <i class="bi bi-flower2"></i>
+                            </div>
+                            <div class="listing_body">
+                                <h6>Heirloom tomatoes</h6>
+                                <small><i class="bi bi-geo-alt"></i> Green Hill Farm &middot; 12km away</small>
+                                <p class="listing_price" style="margin-top: 8px; margin-bottom: 10px;">$0.80/kg</p>
+                                <button class="btn btn-outline-success btn-sm w-100">Contact farmer</button>
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="col-lg-4 col-md-6">
+                        <div class="listing_card">
+                            <div class="listing_img">
+                                <span class="listing_badge">In stock</span>
+                                <i class="bi bi-egg-fill"></i>
+                            </div>
+                            <div class="listing_body">
+                                <h6>Free-range eggs</h6>
+                                <small><i class="bi bi-geo-alt"></i> Sunrise Fields &middot; 5km away</small>
+                                <p class="listing_price" style="margin-top: 8px; margin-bottom: 10px;">$3/dozen</p>
+                                <button class="btn btn-outline-success btn-sm w-100">Contact farmer</button>
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="col-lg-4 col-md-6">
+                        <div class="listing_card">
+                            <div class="listing_img">
+                                <span class="listing_badge">Low stock</span>
+                                <i class="bi bi-cup-straw"></i>
+                            </div>
+                            <div class="listing_body">
+                                <h6>Goat milk</h6>
+                                <small><i class="bi bi-geo-alt"></i> Green Hill Farm &middot; 20km away</small>
+                                <p class="listing_price" style="margin-top: 8px; margin-bottom: 10px;">$1.50/l</p>
+                                <button class="btn btn-outline-success btn-sm w-100">Contact farmer</button>
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="col-lg-4 col-md-6">
+                        <div class="listing_card">
+                            <div class="listing_img">
+                                <span class="listing_badge">In stock</span>
+                                <i class="bi bi-basket2-fill"></i>
+                            </div>
+                            <div class="listing_body">
+                                <h6>Sweet corn</h6>
+                                <small><i class="bi bi-geo-alt"></i> Sunrise Fields &middot; 8km away</small>
+                                <p class="listing_price" style="margin-top: 8px; margin-bottom: 10px;">$0.50/ear</p>
+                                <button class="btn btn-outline-success btn-sm w-100">Contact farmer</button>
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="col-lg-4 col-md-6">
+                        <div class="listing_card">
+                            <div class="listing_img">
+                                <span class="listing_badge">In stock</span>
+                                <i class="bi bi-flower3"></i>
+                            </div>
+                            <div class="listing_body">
+                                <h6>Fresh lavender</h6>
+                                <small><i class="bi bi-geo-alt"></i> Rolling Acres &middot; 15km away</small>
+                                <p class="listing_price" style="margin-top: 8px; margin-bottom: 10px;">$4/bunch</p>
+                                <button class="btn btn-outline-success btn-sm w-100">Contact farmer</button>
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="col-lg-4 col-md-6">
+                        <div class="listing_card">
+                            <div class="listing_img">
+                                <span class="listing_badge">In stock</span>
+                                <i class="bi bi-egg"></i>
+                            </div>
+                            <div class="listing_body">
+                                <h6>Grass-fed beef</h6>
+                                <small><i class="bi bi-geo-alt"></i> Rolling Acres &middot; 15km away</small>
+                                <p class="listing_price" style="margin-top: 8px; margin-bottom: 10px;">$6/kg</p>
+                                <button class="btn btn-outline-success btn-sm w-100">Contact farmer</button>
+                            </div>
+                        </div>
+                    </div>
+ 
+                </div>
+ 
+                <div class="mkt_empty" id="emptyState">
+                    <i class="bi bi-emoji-frown"></i>
+                    <h6>No listings match your filters</h6>
+                    <small>Try adjusting your search or clearing a filter</small>
+                </div>
+ 
+                <nav aria-label="Marketplace pagination" style="margin-top: 30px;">
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item disabled">
+                            <a class="page-link" href="#" style="color: rgb(85, 145, 85);">Previous</a>
+                        </li>
+                        <li class="page-item active">
+                            <a class="page-link" href="#" style="background-color: rgb(85, 145, 85); border-color: rgb(85, 145, 85);">1</a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link" href="#" style="color: rgb(85, 145, 85);">2</a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link" href="#" style="color: rgb(85, 145, 85);">3</a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link" href="#" style="color: rgb(85, 145, 85);">Next</a>
+                        </li>
+                    </ul>
+                </nav>
+ 
+            </div>
+ 
+        </div>
+    </div>
+ 
+    <footer>
+        <div class="row">
+            <div class="col-lg-3 col-md-6" style="margin-bottom: 25px;">
+                <h6>FarmDirect</h6>
+                <small>Connecting farmers and buyers directly, no middlemen involved.</small>
+                <div class="footer_social" style="margin-top: 15px;">
+                    <i class="bi bi-facebook"></i>
+                    <i class="bi bi-instagram"></i>
+                    <i class="bi bi-twitter-x"></i>
+                </div>
+            </div>
+ 
+            <div class="col-lg-3 col-md-6" style="margin-bottom: 25px;">
+                <h6>Platform</h6>
+                <a href="./marketplace.html">Marketplace</a>
+                <a href="./howitworks.html">How it works</a>
+                <a href="./getstarted.html">Get started</a>
+            </div>
+ 
+            <div class="col-lg-3 col-md-6" style="margin-bottom: 25px;">
+                <h6>Support</h6>
+                <a href="./contact.html">Contact us</a>
+                <a href="./faq.html">FAQ</a>
+            </div>
+ 
+            <div class="col-lg-3 col-md-6" style="margin-bottom: 25px;">
+                <h6>Legal</h6>
+                <a href="./terms.html">Terms of service</a>
+                <a href="./privacy.html">Privacy policy</a>
+            </div>
+        </div>
+ 
+        <div class="footer_bottom">
+            &copy; 2026 FarmDirect. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="./JS/marketplace.js"></script>
+</body>
+</html>
+ 
+

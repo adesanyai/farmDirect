@@ -1,0 +1,266 @@
+
+/* ===== GENERAL STYLES ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: rgb(40, 55, 40);
+    background-color: #fff;
+}
+
+.site_logo {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ===== HEADER ===== */
+
+.site_header .navbar {
+    padding: 15px 0;
+}
+
+.site_header .nav-link {
+    color: rgb(45, 65, 45);
+    font-weight: 600;
+    margin-left: 12px;
+}
+
+.site_header .nav-link:hover,
+.site_header .nav-link.active {
+    color: rgb(85, 145, 85);
+}
+
+
+/* ===== CONTACT HERO ===== */
+
+.contact_hero {
+    padding: 75px 20px;
+    background-color: rgb(237, 255, 237);
+}
+
+.contact_hero p:first-child {
+    color: rgb(85, 145, 85);
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.contact_hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.contact_hero p:last-child {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #666;
+    line-height: 1.7;
+}
+
+
+/* ===== CONTACT SECTION ===== */
+
+.contact_section {
+    padding: 90px 20px;
+    background-color: #fff;
+}
+
+.contact_info_col h2 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.contact_info_col > p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.contact_info_item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.contact_icon {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgb(221, 255, 221);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact_icon i {
+    color: rgb(85, 145, 85);
+    font-size: 1.3rem;
+}
+
+.contact_info_item h6 {
+    margin-bottom: 3px;
+    font-weight: 700;
+}
+
+.contact_info_item small {
+    color: grey;
+    line-height: 1.5;
+}
+
+
+/* ===== CONTACT FORM ===== */
+
+.contact_form {
+    background-color: #fff;
+    border: 1px solid rgb(210, 230, 210);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.contact_form h3 {
+    font-weight: 700;
+}
+
+.contact_form label {
+    color: rgb(85, 145, 85);
+    font-weight: bold;
+}
+
+.contact_form .form-control,
+.contact_form .form-select {
+    border: 1px solid rgb(85, 145, 85);
+    padding: 10px;
+}
+
+.contact_form .form-control:focus,
+.contact_form .form-select:focus {
+    border-color: rgb(85, 145, 85);
+    box-shadow: 0 0 0 0.2rem rgba(85, 145, 85, 0.25);
+}
+
+.contact_form button {
+    background-color: rgb(85, 145, 85);
+    border-color: rgb(85, 145, 85);
+}
+
+.contact_form button:hover {
+    background-color: rgb(65, 120, 65);
+    border-color: rgb(65, 120, 65);
+}
+
+.contact_error {
+    color: #dc3545;
+    font-size: 14px;
+    line-height: 1.35;
+    display: block;
+    margin-top: 4px;
+}
+
+.contact_success {
+    color: rgb(55, 125, 55);
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+}
+
+.local_message_notice {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* ===== FOOTER ===== */
+
+footer {
+    background-color: rgb(30, 50, 30);
+    color: rgb(200, 220, 200);
+    padding: 60px 20px 20px;
+}
+
+footer h6 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+footer p {
+    line-height: 1.7;
+}
+
+footer a {
+    color: rgb(200, 220, 200);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+footer a:hover {
+    color: #fff;
+}
+
+.footer_bottom {
+    border-top: 1px solid rgb(60, 80, 60);
+    margin-top: 30px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+}
+
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 767px) {
+
+    .contact_hero {
+        padding: 55px 15px;
+    }
+
+    .contact_hero h1 {
+        font-size: 32px;
+    }
+
+    .contact_section {
+        padding: 55px 15px;
+    }
+
+    .contact_form {
+        padding: 22px;
+    }
+
+    footer {
+        padding: 45px 20px 20px;
+        text-align: center;
+    }
+
+    footer .site_logo {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .contact_hero h1 {
+        font-size: 28px;
+    }
+
+    .contact_form {
+        padding: 18px;
+    }
+
+    .site_logo {
+        width: 125px;
+    }
+}
+

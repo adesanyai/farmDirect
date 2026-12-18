@@ -1,0 +1,165 @@
+*{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+    img{
+        width: 190px;
+    }
+    .site_header{
+    border-bottom: 1px solid grey;
+    }
+    .site_header .site_logo{
+        width: 190px;
+    }
+    .site_header .nav-link{
+        color: #212529;
+        font-weight: bold;
+    }
+    .site_header .nav-link:hover,
+    .site_header .nav-link.active{
+        color: rgb(85, 145, 85);
+    }
+    .site_header .btn{
+        font-weight: bold;
+        white-space: nowrap;
+    }
+    .site_header .navbar-nav{
+        gap: 0.5rem;
+    }
+    header{
+        border-bottom: 1px solid grey;
+    }
+    section{
+
+        padding: 50px 20px;
+        background-color: rgb(221, 242, 255);
+
+
+    }
+    .section_div{
+
+        width: 50%;
+        margin: auto;
+        padding: 25px 25px 30px 25px;
+        background-color: #fff;
+        border: 1px solid grey;
+        border-radius: 20px;
+    }
+    .logo_div{
+        text-align: center;
+        font-size: 30px;
+    }
+    h1{
+        text-align: center;
+        margin-bottom: 5px;
+        font-size: 40px;
+        color: #0B5ED7;
+    }
+    .signup_sub{
+        text-align: center;
+        color: grey;
+        margin-bottom: 25px;
+        display: block;
+    }
+    .form-control{
+        padding: 10px;
+        font-size: 18px;
+        border: 1px solid #0B5ED7;
+
+    }
+    label{
+        color: #0B5ED7;
+        font-weight: bold;
+
+    }
+    form h5 {
+        font-size: 14px;
+        line-height: 1.35;
+        color: #dc3545;
+        margin-top: 4px;
+        margin-bottom: 0;
+    }
+    .form-check-label{
+        font-weight: normal;
+        color: #212529;
+        font-size: 16px;
+    }
+    .terms_row{
+        font-size: 14px;
+        color: grey;
+    }
+    .terms_row a{
+        color: #0B5ED7;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    .btn_div{
+        text-align: center;
+    }
+    .login_link{
+        text-align: center;
+        font-size: 14px;
+        color: grey;
+        margin-top: 10px;
+    }
+    .login_link a{
+        color: #0B5ED7;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    /* MEDIAQUERY */
+
+    /* largescreen */
+    @media (min-width:992px){
+    .site_header .navbar-nav{
+        gap: 1rem;
+    }
+}
+    /* mediumscreen */
+    @media (max-width:768px) and (max-width:991.98px){
+        .section_div{
+            width: 75%;
+        }
+        .site_header .site_logo{
+        width: 140px;
+        }
+        .site_header .nav-link{
+            font-size: 0.95rem;
+            padding: 0.4rem 0.4rem;
+        }
+        .site_header .btn{
+            font-size: 0.9rem;
+            padding: 0.3rem 0.7rem;
+        }
+        .site_header .navbar-nav{
+            gap: 0.3rem;
+        }
+
+    }
+
+    @media (max-width:767.98px) {
+         .site_header .site_logo{
+        width: 150px;
+        }
+        .site_header .navbar-nav{
+            padding: 15px 0;
+            text-align: center;
+        }
+        .site_header .nav-item .btn{
+            width: 100%;
+        }
+        section{
+            padding: 25px 15px;
+        }
+        .section_div{
+            width: 100%;
+            padding: 18px;
+        }
+        h1{
+            font-size: 30px;
+        }
+
+    }
+

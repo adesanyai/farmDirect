@@ -1,0 +1,385 @@
+  *{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: content-box;
+        font-family: Arial, Helvetica, sans-serif;
+
+    }
+    /* header */
+   .site_header{
+    border-bottom: 1px solid grey;
+    }
+    .site_header .site_logo{
+        width: 190px;
+    }
+    .site_header .nav-link{
+        color: #212529;
+        font-weight: bold;
+    }
+    .site_header .nav-link:hover,
+    .site_header .nav-link.active{
+        color: rgb(85, 145, 85);
+    }
+    .site_header .btn{
+        font-weight: bold;
+        white-space: nowrap;
+    }
+    .site_header .navbar-nav{
+        gap: 0.5rem;
+    }
+    img{
+        width: 190px;
+    }
+
+    /* section1 */
+    .section1{
+        padding: 30px;
+        background-image:
+        linear-gradient(
+          90deg,
+          rgba(0, 0, 0, 0.75) 0%,
+          rgba(0, 0, 0, 0.70) 25%,
+          rgba(0, 0, 0, 0.15) 100%
+        ),
+        url("/images/farmer\ image.avif");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+
+    }
+    .section1_row1{
+        text-align: left;
+
+        width: 60%;
+        padding: 20px 0px;
+        border-radius: 20px;
+
+    }
+    .section1_h1{
+        font-size: 70px;
+        color: white;
+        font-weight: bolder;
+    }
+    .section1_p{
+        font-size: 20px;
+        color: white;
+        font-weight: bold;
+        margin: 10px 0px;
+    }
+
+    /* section2 */
+    .section2{
+        padding: 90px;
+        background-color: rgb(237, 255, 237);
+
+    }
+    .section2_icon{
+        margin:auto;
+        width: 25px;
+        height: 25px;
+        background-color: rgb(221, 255, 221);
+        border-radius: 50%;
+        padding: 5px;
+
+    }
+     /* ---- section3: why choose us ---- */
+    .section3{
+        padding: 90px;
+        background-color: #fff;
+    }
+    .section3_card{
+        text-align: center;
+        padding: 20px;
+    }
+    .section3_icon{
+        margin: auto;
+        width: 55px;
+        height: 55px;
+        background-color: rgb(221, 255, 221);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .section3_icon i{
+        color: rgb(85, 145, 85);
+        font-size: 1.6rem;
+    }
+
+    /* ---- section4: featured listings ---- */
+    .section4{
+        padding: 90px;
+        background-color: rgb(237, 255, 237);
+    }
+    .listing_card{
+        border: 1px solid rgb(210, 230, 210);
+        border-radius: 12px;
+        overflow: hidden;
+        background-color: #fff;
+        margin-bottom: 20px;
+    }
+    .listing_img{
+        height: 140px;
+        background-color: rgb(221, 255, 221);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .listing_img i{
+        font-size: 2rem;
+        color: rgb(85, 145, 85);
+    }
+    .listing_body{
+        padding: 15px;
+    }
+    .listing_price{
+        color: rgb(85, 145, 85);
+        font-weight: bold;
+    }
+
+    /* ---- section5: testimonial ---- */
+    .section5{
+        padding: 70px 90px;
+        background-color: rgb(85, 145, 85);
+        color: #fff;
+        text-align: center;
+    }
+    .section5_quote{
+        font-size: 22px;
+        font-style: italic;
+        max-width: 700px;
+        margin: 0 auto 15px auto;
+    }
+
+    /* ---- section6: final cta ---- */
+    .section6{
+        padding: 70px 90px;
+        text-align: center;
+        background-color: #fff;
+    }
+
+    /* ===== FAQ SECTION ===== */
+    .faq_section{
+        padding: 90px;
+        background-color: #fff;
+    }
+    .faq_accordion .accordion-item{
+        border: 1px solid rgb(210, 230, 210);
+        border-radius: 12px;
+        overflow: hidden;
+        margin-bottom: 12px;
+    }
+    .faq_accordion .accordion-button{
+        font-weight: bold;
+        color: #212529;
+        background-color: #fff;
+    }
+    .faq_accordion .accordion-button:not(.collapsed){
+        color: rgb(85, 145, 85);
+        background-color: rgb(237, 255, 237);
+        box-shadow: none;
+    }
+    .faq_accordion .accordion-button:focus{
+        border-color: rgb(85, 145, 85);
+        box-shadow: 0 0 0 0.2rem rgba(85, 145, 85, 0.25);
+    }
+    .faq_accordion .accordion-body{
+        color: grey;
+        font-size: 15px;
+    }
+
+    /* ===== CONTACT SECTION ===== */
+    .contact_section{
+        padding: 90px;
+        background-color: rgb(237, 255, 237);
+    }
+    .contact_info_col{
+        margin-bottom: 30px;
+    }
+    .contact_info_item{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+    .contact_icon{
+        flex-shrink: 0;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: rgb(221, 255, 221);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .contact_icon i{
+        color: rgb(85, 145, 85);
+        font-size: 1.3rem;
+    }
+    .contact_info_item h6{
+        margin-bottom: 2px;
+    }
+    .contact_info_item small{
+        color: grey;
+        word-break: break-word;
+    }
+    .contact_form{
+        background-color: #fff;
+        border: 1px solid rgb(210, 230, 210);
+        border-radius: 16px;
+        padding: 30px;
+    }
+    .contact_form label{
+        color: rgb(85, 145, 85);
+        font-weight: bold;
+    }
+    .contact_form .form-control,
+    .contact_form .form-select{
+        border: 1px solid rgb(85, 145, 85);
+        padding: 10px;
+    }
+    .contact_form .form-control:focus,
+    .contact_form .form-select:focus{
+        box-shadow: 0 0 0 0.2rem rgba(85, 145, 85, 0.25);
+    }
+    .contact_error{
+        color: #dc3545;
+        font-size: 14px;
+        line-height: 1.35;
+        display: block;
+    }
+    .contact_success{
+        color: rgb(85, 145, 85);
+        font-weight: bold;
+        display: block;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    /* ---- footer ---- */
+    footer{
+        background-color: rgb(30, 50, 30);
+        color: rgb(200, 220, 200);
+        padding: 60px 90px 20px 90px;
+    }
+    footer h6{
+        color: #fff;
+        margin-bottom: 15px;
+    }
+    footer a{
+        color: rgb(200, 220, 200);
+        text-decoration: none;
+        display: block;
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+    footer a:hover{
+        color: #fff;
+    }
+    .footer_bottom{
+        border-top: 1px solid rgb(60, 80, 60);
+        margin-top: 30px;
+        padding-top: 20px;
+        text-align: center;
+        font-size: 13px;
+    }
+    .footer_social i{
+        font-size: 1.2rem;
+        margin-right: 15px;
+        color: rgb(200, 220, 200);
+    }
+
+
+    /* mediaquery */
+    /* large screens */
+@media (min-width:992px){
+    .site_header .navbar-nav{
+        gap: 1rem;
+    }
+}
+
+/* medium screens (tablet) */
+@media (min-width:768px) and (max-width:991.98px){
+    .site_header .site_logo{
+        width: 140px;
+    }
+    .site_header .nav-link{
+        font-size: 0.95rem;
+        padding: 0.4rem 0.4rem;
+    }
+    .site_header .btn{
+        font-size: 0.9rem;
+        padding: 0.3rem 0.7rem;
+    }
+    .site_header .navbar-nav{
+        gap: 0.3rem;
+    }
+    .faq_section, .contact_section{
+        padding: 60px 40px;
+    }
+
+}
+
+    @media (max-width:767.98px) {
+        .section1{
+            padding: 30px;
+        }
+        .section1_row1{
+            width: 100%;
+        }
+        .section1_h1{
+            font-size: 35px;
+        }
+        .section1_p{
+            font-size: 17px;
+        }
+        .btn_section1{
+            margin: 10px 0px;
+            width: 60%;
+        }
+        .section2{
+            padding: 20px;
+        }
+        .section2_row2{
+            width:90%;
+            margin: 10px 0px;
+        }
+        .site_header .site_logo{
+            width: 150px;
+        }
+        .site_header .navbar-nav{
+            padding: 15px 0;
+            text-align: center;
+        }
+        .site_header .nav-item .btn{
+            width: 100%;
+        }
+            .section3, .section4{
+            padding: 30px;
+        }
+        .section5, .section6{
+            padding: 40px 25px;
+        }
+        .section5_quote{
+            font-size: 18px;
+        }
+        .faq_section, .contact_section{
+        padding: 30px 15px;
+        }
+        .contact_form{
+            padding: 20px;
+        }
+        .contact_info_item{
+            margin-bottom: 18px;
+        }
+        footer{
+            padding: 40px 25px 20px 25px;
+            text-align: center;
+        }
+        footer a{
+            display: inline-block;
+            margin: 0 8px 8px 8px;
+        }
+
+    }

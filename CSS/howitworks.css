@@ -1,0 +1,107 @@
+*{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+    img{
+        width: 190px;
+    }
+    .site_header{
+    border-bottom: 1px solid grey;
+    }
+    .site_header .site_logo{
+        width: 190px;
+    }
+    .site_header .nav-link{
+        color: #212529;
+        font-weight: bold;
+    }
+    .site_header .nav-link:hover,
+    .site_header .nav-link.active{
+        color: rgb(85, 145, 85);
+    }
+    .site_header .btn{
+        font-weight: bold;
+        white-space: nowrap;
+    }
+    .site_header .navbar-nav{
+        gap: 0.5rem;
+    }
+    main{
+
+        padding: 26px;
+        background-color:rgb(237, 255, 237);
+    }
+    .flexEachList{
+        display: flex;
+        align-items: center;
+
+    }
+    .list{
+        margin: 10px 6px 10px 0px;
+        width: 25px;
+        height: 25px;
+        color: green;
+        background-color: rgb(221, 255, 221);
+        border-radius: 50%;
+        border: 2px solid green;
+        text-align: center;
+        font-size: 12px;
+        padding: 2px;
+    }
+
+    .list2{
+        margin: 10px 6px 10px 0px;
+        width: 25px;
+        height: 25px;
+        color: green;
+        background-color: rgb(221, 242, 255);
+        border-radius: 50%;
+        border: 2px solid #0B5ED7;
+        text-align: center;
+        font-size: 12px;
+        padding: 2px;
+    }
+    /* large screens */
+    @media (min-width:992px){
+        .site_header .navbar-nav{
+            gap: 1rem;
+        }
+    }
+
+    /* medium screens (tablet) */
+    @media (min-width:768px) and (max-width:991.98px){
+        .site_header .site_logo{
+            width: 140px;
+        }
+        .site_header .nav-link{
+            font-size: 0.95rem;
+            padding: 0.4rem 0.4rem;
+        }
+        .site_header .btn{
+            font-size: 0.9rem;
+            padding: 0.3rem 0.7rem;
+        }
+        .site_header .navbar-nav{
+            gap: 0.3rem;
+        }
+    }
+    /* smallscreen */
+    @media (max-width:767.98px) {
+        .row1{
+            margin: 10px 0px;
+        }
+        .col1{
+            margin: 20px 0px;
+        }
+        .site_header .site_logo{
+            width: 150px;
+        }
+        .site_header .navbar-nav{
+            padding: 15px 0;
+            text-align: center;
+        }
+        .site_header .nav-item .btn{
+            width: 100%;
+        }
+    }

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buyers Signup</title>
+    <link rel="shortcut icon" href="./images/farmdirect-favicon-64.png" type="image/x-icon">
+    <link rel="stylesheet" href="./CSS/buyersignup.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js
+    "></script>
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="./JS/helpers.js"></script>
+</head>
+
+<body>
+    <header class="site_header">
+    <nav class="navbar navbar-expand-md bg-body-tertiary">
+        <div class="container">
+
+            <a class="navbar-brand" href="./index.html">
+                <img src="./images/farmdirect-logo.png" alt="FarmDirect" class="site_logo">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto align-items-md-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./howitworks.html">How it works</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-outline-success" href="./loginpage.html">Log in</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-success" href="./getstarted.html">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+    <section>
+        <div class="section_div">
+            <div class="logo_div">
+                <img src="./images/farmdirect-logo.png" alt="" style="width:170px ;">
+            </div>
+            <div>
+                <h1>
+                   Create a Buyers Account
+                </h1>
+                <small class="signup_sub">Sign up as a wholesaler or retailer</small>
+            </div>
+            
+            <div style="margin: auto; width: 90%;">
+                <form>
+                    <div class="mb-3">
+                        <label for="buyerFullName" class="form-label">Full Name</label>
+                        <input type="text" required class="form-control" id="buyerFullName" name="buyerFullName" placeholder="e.g Amaka Olukoya">
+                        <h5 class="fullNameError"></h5>   
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="buyerBusinessName" class="form-label">Business Name</label>
+                        <input type="text" required class="form-control" id="buyerBusinessName" name="buyerBusinessName" placeholder="e.g Freshfoods Enterprise">
+                        <h5 class="businessNameError"></h5>   
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label" style="display: block;">Business type</label>
+                        
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" required type="radio" name="buyerBusinessType" id="buyerTypeWholesaler" value="wholesaler">
+                            <label class="form-check-label" for="buyerTypeWholesaler">Wholesaler</label>
+                        </div>
+
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" required type="radio" name="buyerBusinessType" id="buyerTypeRetailer" value="retailer">
+                            <label class="form-check-label" for="buyerTypeRetailer">Retailer</label>
+                        </div>
+
+                        <h5 class="businessTypeError"></h5>   
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="buyerEmail" class="form-label">Email</label>
+                        <input type="email" required class="form-control" id="buyerEmail" name="buyerEmail" placeholder="you@gmail.com">
+                        <h5 class="emailError"></h5>   
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="buyerLocation" class="form-label">Location</label>
+                        <input type="text" required class="form-control" id="buyerLocation" name="buyerLocation" placeholder="City/Region">
+                        <h5 class="locationError"></h5>   
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="buyerPassword" class="form-label">Password</label>
+                        <input type="password" required class="form-control" id="buyerPassword" name="buyerPassword" placeholder="Create a secure password">
+                        <h5 class="passwordError"></h5>   
+                    </div>
+
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" required class="form-check-input" id="buyerTerms" name="buyerTerms">
+                        <label class="form-check-label terms_row" for="buyerTerms">I agree to the <a href="./terms.html">Terms of service</a> and <a href="./privacy.html">Privacy policy</a></label>
+                
+                    </div>
+                
+                    <div class="btn_div">
+                        <button type="submit" class="btn btn-primary px-4 py-1 fs-3 my-3 w-100" >Create account</button>
+                    </div>
+
+                    <div class="login_link">
+                        Already have an account? <a href="./loginpage.html">Log in</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <script src="./JS/buyersignup.js"></script>
+</body>
+
+
+</html>

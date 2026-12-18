@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Dashboard - FarmDirect</title>
+    <link rel="stylesheet" href="./CSS/farmersdash.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="./JS/helpers.js"></script>
+</head>
+<style>
+   
+ 
+</style>
+<body>
+ 
+    
+    <header class="dash_topbar">
+        <div class="dash_topbar_inner">
+            <div class="d-flex align-items-center gap-2">
+                
+                <a href="./index.html">
+                    <img src="./images/farmdirect-logo.png" alt="FarmDirect" class="site_logo">
+                </a>
+            </div>
+ 
+            <div class="d-flex align-items-center gap-3">
+                <div class="dropdown">
+                    <button class="dash_user_btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <span class="dash_avatar" style="width:32px; height:32px; font-size:13px;">AO</span>
+                        <span class="dash_user_name">Amaka Olukoya</span>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li><a class="dropdown-item" href="./marketplace.html"><i class="bi bi-shop me-2"></i>View marketplace</a></li>
+                        <li><a class="dropdown-item" href="#" data-goto="pane-profile"><i class="bi bi-person me-2"></i>My profile</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item text-danger" href="./loginpage.html" id="logoutLink"><i class="bi bi-box-arrow-right me-2"></i>Log out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+ 
+    <div class="dash_wrap">
+ 
+        
+        <div class="dash_sidebar_col">
+            <aside class="offcanvas-lg offcanvas-start dash_sidebar" tabindex="-1" id="dashSidebar" aria-labelledby="dashSidebarLabel">
+ 
+                <div class="offcanvas-header">
+                    <h6 class="offcanvas-title dash_sidebar_brand" id="dashSidebarLabel"><i class="bi bi-flower3 me-2"></i>FarmDirect</h6>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#dashSidebar" aria-label="Close"></button>
+                </div>
+ 
+                <div class="offcanvas-body">
+                    <div class="dash_sidebar_inner">
+ 
+                        <div class="dash_profile">
+                            <div class="dash_avatar">GH</div>
+                            <div>
+                                <h6>Green Hill Farm</h6>
+                                <small><i class="bi bi-patch-check-fill"></i> Verified farmer</small>
+                            </div>
+                        </div>
+ 
+                        <div class="nav flex-column nav-pills dash_nav" role="tablist">
+                            <button class="nav-link active" id="tab-overview" data-bs-toggle="pill" data-bs-target="#pane-overview" type="button" role="tab" aria-controls="pane-overview" aria-selected="true">
+                                <span class="nav_inner" data-bs-dismiss="offcanvas" data-bs-target="#dashSidebar"><i class="bi bi-grid"></i> Overview</span>
+                            </button>
+                            <button class="nav-link" id="tab-listings" data-bs-toggle="pill" data-bs-target="#pane-listings" type="button" role="tab" aria-controls="pane-listings" aria-selected="false">
+                                <span class="nav_inner" data-bs-dismiss="offcanvas" data-bs-target="#dashSidebar"><i class="bi bi-basket"></i> My listings</span>
+                            </button>
+                            <button class="nav-link" id="tab-add" data-bs-toggle="pill" data-bs-target="#pane-add" type="button" role="tab" aria-controls="pane-add" aria-selected="false">
+                                <span class="nav_inner" data-bs-dismiss="offcanvas" data-bs-target="#dashSidebar"><i class="bi bi-plus-circle"></i> Add listing</span>
+                            </button>
+                            <button class="nav-link" id="tab-orders" data-bs-toggle="pill" data-bs-target="#pane-orders" type="button" role="tab" aria-controls="pane-orders" aria-selected="false">
+                                <span class="nav_inner" data-bs-dismiss="offcanvas" data-bs-target="#dashSidebar"><i class="bi bi-box-seam"></i> Orders <span class="badge rounded-pill bg-warning text-dark" id="farmerOrdersBadge">0</span></span>
+                            </button>
+                            <button class="nav-link" id="tab-messages" data-bs-toggle="pill" data-bs-target="#pane-messages" type="button" role="tab" aria-controls="pane-messages" aria-selected="false">
+                                <span class="nav_inner" data-bs-dismiss="offcanvas" data-bs-target="#dashSidebar"><i class="bi bi-chat-dots"></i> Messages <span class="badge rounded-pill bg-danger" id="farmerMessagesBadge">0</span></span>
+                            </button>
+                            <button class="nav-link" id="tab-profile" data-bs-toggle="pill" data-bs-target="#pane-profile" type="button" role="tab" aria-controls="pane-profile" aria-selected="false">
+                                <span class="nav_inner" data-bs-dismiss="offcanvas" data-bs-target="#dashSidebar"><i class="bi bi-person-gear"></i> Profile &amp; delivery</span>
+                            </button>
+                        </div>
+ 
+                        <div class="dash_sidebar_links">
+                            <a href="./marketplace.html"><i class="bi bi-shop"></i> View marketplace</a>
+                            <a href="./loginpage.html"><i class="bi bi-box-arrow-right"></i> Log out</a>
+                        </div>
+ 
+                    </div>
+                </div>
+            </aside>
+        </div>
+ 
+        
+        <main class="dash_content">
+            <div class="tab-content">
+ 
+                
+                <div class="tab-pane fade show active" id="pane-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
+ 
+                    <div class="dash_head">
+                        <div>
+                            <h4>Welcome back, Amaka</h4>
+                            <small>Here's what's happening on your farm today</small>
+                        </div>
+                        <button class="btn btn-success fw-bold" type="button" data-goto="pane-add"><i class="bi bi-plus-lg me-1"></i> Add listing</button>
+                    </div>
+ 
+                    <div class="row g-3 mb-4">
+                        <div class="col-6 col-xl-3">
+                            <div class="dash_card stat_card">
+                                <div class="stat_icon"><i class="bi bi-basket"></i></div>
+                                <div><div class="stat_num" id="farmerActiveListingsCount">0</div><div class="stat_label">Active listings</div></div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-xl-3">
+                            <div class="dash_card stat_card">
+                                <div class="stat_icon"><i class="bi bi-box-seam"></i></div>
+                                <div><div class="stat_num" id="farmerOrderRequestsCount">0</div><div class="stat_label">Order requests</div></div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-xl-3">
+                            <div class="dash_card stat_card">
+                                <div class="stat_icon"><i class="bi bi-chat-dots"></i></div>
+                                <div><div class="stat_num" id="farmerUnreadMessagesCount">0</div><div class="stat_label">Unread messages</div></div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-xl-3">
+                            <div class="dash_card stat_card">
+                                <div class="stat_icon"><i class="bi bi-check2-circle"></i></div>
+                                <div><div class="stat_num" id="farmerOrdersCompletedCount">0</div><div class="stat_label">Orders completed</div></div>
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="row g-3">
+                        <div class="col-xl-6">
+                            <div class="dash_card h-100">
+                                <h6 class="card_title">Recent order requests</h6>
+ 
+                                <div class="mini_row">
+                                    <div class="chat_avatar">FM</div>
+                                    <div class="mini_body"><h6>Tomatoes &middot; 50kg</h6><small>Fresh Mart Retail &middot; 2 hours ago</small></div>
+                                    <span class="status_pill st_low">Pending</span>
+                                </div>
+                                <div class="mini_row">
+                                    <div class="chat_avatar">BG</div>
+                                    <div class="mini_body"><h6>Sweet corn &middot; 300 ears</h6><small>BigGrocer Wholesale &middot; yesterday</small></div>
+                                    <span class="status_pill st_low">Pending</span>
+                                </div>
+                                <div class="mini_row">
+                                    <div class="chat_avatar">CM</div>
+                                    <div class="mini_body"><h6>Free-range eggs &middot; 20 dozen</h6><small>Corner Market &middot; 2 days ago</small></div>
+                                    <span class="status_pill st_active">Accepted</span>
+                                </div>
+ 
+                                <button class="btn btn-outline-success btn-sm mt-3" type="button" data-goto="pane-orders">View all orders</button>
+                            </div>
+                        </div>
+ 
+                        <div class="col-xl-6">
+                            <div class="dash_card h-100">
+                                <h6 class="card_title">Latest messages</h6>
+ 
+                                <div class="mini_row">
+                                    <div class="chat_avatar">FM</div>
+                                    <div class="mini_body"><h6>Fresh Mart Retail</h6><small>Do you deliver to Westside?</small></div>
+                                    <span class="badge rounded-pill bg-danger">2</span>
+                                </div>
+                                <div class="mini_row">
+                                    <div class="chat_avatar">BG</div>
+                                    <div class="mini_body"><h6>BigGrocer Wholesale</h6><small>Can you supply weekly?</small></div>
+                                    <span class="badge rounded-pill bg-danger">3</span>
+                                </div>
+                                <div class="mini_row">
+                                    <div class="chat_avatar">CM</div>
+                                    <div class="mini_body"><h6>Corner Market</h6><small>Thanks, see you Friday</small></div>
+                                </div>
+ 
+                                <button class="btn btn-outline-success btn-sm mt-3" type="button" data-goto="pane-messages">Open messages</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+ 
+                
+                <div class="tab-pane fade" id="pane-listings" role="tabpanel" aria-labelledby="tab-listings" tabindex="0">
+ 
+                    <div class="dash_head">
+                        <div>
+                            <h4>My listings</h4>
+                            <small>Produce you've posted on the marketplace</small>
+                        </div>
+                        <button class="btn btn-success fw-bold" type="button" data-goto="pane-add"><i class="bi bi-plus-lg me-1"></i> Add listing</button>
+                    </div>
+ 
+                    <div class="row g-3" id="myListingsGrid">
+ 
+                        <div class="col-12 col-sm-6 col-xl-4">
+                            <div class="listing_card" data-listing-id="1">
+                                <div class="listing_img">
+                                    <span class="status_pill st_active listing_badge">Active</span>
+                                    <i class="bi bi-flower2"></i>
+                                </div>
+                                <div class="listing_body">
+                                    <h6>Heirloom tomatoes</h6>
+                                    <small><i class="bi bi-geo-alt"></i> Ibadan &middot; Posted 3 days ago</small>
+                                    <p class="listing_price mt-2 mb-1">$0.80/kg</p>
+                                    <small>200kg available</small>
+                                    <div class="d-flex gap-2 mt-3">
+                                        <button class="btn btn-outline-success btn-sm flex-fill" type="button" data-action="edit"><i class="bi bi-pencil"></i> Edit</button>
+                                        <button class="btn btn-outline-danger btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal" data-action="delete"><i class="bi bi-trash"></i> Delete</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+ 
+                        <div class="col-12 col-sm-6 col-xl-4">
+                            <div class="listing_card" data-listing-id="2">
+                                <div class="listing_img">
+                                    <span class="status_pill st_low listing_badge">Low stock</span>
+                                    <i class="bi bi-egg-fill"></i>
+                                </div>
+                                <div class="listing_body">
+                                    <h6>Free-range eggs</h6>
+                                    <small><i class="bi bi-geo-alt"></i> Ibadan &middot; Posted 1 week ago</small>
+                                    <p class="listing_price mt-2 mb-1">$3/dozen</p>
+                                    <small>12 dozen available</small>
+                                    <div class="d-flex gap-2 mt-3">
+                                        <button class="btn btn-outline-success btn-sm flex-fill" type="button" data-action="edit"><i class="bi bi-pencil"></i> Edit</button>
+                                        <button class="btn btn-outline-danger btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal" data-action="delete"><i class="bi bi-trash"></i> Delete</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+ 
+                        <div class="col-12 col-sm-6 col-xl-4">
+                            <div class="listing_card" data-listing-id="3">
+                                <div class="listing_img">
+                                    <span class="status_pill st_out listing_badge">Sold out</span>
+                                    <i class="bi bi-cup-straw"></i>
+                                </div>
+                                <div class="listing_body">
+                                    <h6>Goat milk</h6>
+                                    <small><i class="bi bi-geo-alt"></i> Ibadan &middot; Posted 2 weeks ago</small>
+                                    <p class="listing_price mt-2 mb-1">$1.50/l</p>
+                                    <small>0l available</small>
+                                    <div class="d-flex gap-2 mt-3">
+                                        <button class="btn btn-outline-success btn-sm flex-fill" type="button" data-action="edit"><i class="bi bi-pencil"></i> Edit</button>
+                                        <button class="btn btn-outline-danger btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal" data-action="delete"><i class="bi bi-trash"></i> Delete</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+ 
+                        <div class="col-12 col-sm-6 col-xl-4">
+                            <div class="listing_card" data-listing-id="4">
+                                <div class="listing_img">
+                                    <span class="status_pill st_active listing_badge">Active</span>
+                                    <i class="bi bi-basket2-fill"></i>
+                                </div>
+                                <div class="listing_body">
+                                    <h6>Sweet corn</h6>
+                                    <small><i class="bi bi-geo-alt"></i> Ibadan &middot; Posted today</small>
+                                    <p class="listing_price mt-2 mb-1">$0.50/ear</p>
+                                    <small>500 ears available</small>
+                                    <div class="d-flex gap-2 mt-3">
+                                        <button class="btn btn-outline-success btn-sm flex-fill" type="button" data-action="edit"><i class="bi bi-pencil"></i> Edit</button>
+                                        <button class="btn btn-outline-danger btn-sm flex-fill" type="button" data-bs-toggle="modal" data-bs-target="#deleteModal" data-action="delete"><i class="bi bi-trash"></i> Delete</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+ 
+                    </div>
+ 
+                    <div class="dash_empty" id="listingsEmpty">
+                        <i class="bi bi-basket"></i>
+                        <h6>You haven't posted anything yet</h6>
+                        <small class="text-secondary">Add your first listing so buyers can find you</small>
+                    </div>
+                </div>
+ 
+                
+                <div class="tab-pane fade" id="pane-add" role="tabpanel" aria-labelledby="tab-add" tabindex="0">
+ 
+                    <div class="dash_head">
+                        <div>
+                            <h4>Add a listing</h4>
+                            <small>Tell buyers what you have available</small>
+                        </div>
+                    </div>
+ 
+                    <div class="dash_card">
+                        <form class="dash_form" id="listingForm">
+                            <div class="row g-3">
+ 
+                                <div class="col-md-6">
+                                    <label for="listingName" class="form-label">Product name</label>
+                                    <input type="text" class="form-control" id="listingName" name="listingName" placeholder="e.g Heirloom tomatoes">
+                                    <small class="field_error listingNameError"></small>
+                                </div>
+ 
+                                <div class="col-md-6">
+                                    <label for="listingCategory" class="form-label">Category</label>
+                                    <select class="form-select" id="listingCategory" name="listingCategory">
+                                        <option value="">Choose a category</option>
+                                        <option value="vegetables">Vegetables</option>
+                                        <option value="fruits">Fruits</option>
+                                        <option value="dairy">Dairy</option>
+                                        <option value="eggs-poultry">Eggs &amp; poultry</option>
+                                        <option value="grains">Grains</option>
+                                        <option value="meat">Meat</option>
+                                    </select>
+                                    <small class="field_error listingCategoryError"></small>
+                                </div>
+ 
+                                <div class="col-sm-6 col-md-4">
+                                    <label for="listingQuantity" class="form-label">Quantity available</label>
+                                    <input type="number" class="form-control" id="listingQuantity" name="listingQuantity" placeholder="e.g 200" min="0">
+                                    <small class="field_error listingQuantityError"></small>
+                                </div>
+ 
+                                <div class="col-sm-6 col-md-4">
+                                    <label for="listingUnit" class="form-label">Unit</label>
+                                    <select class="form-select" id="listingUnit" name="listingUnit">
+                                        <option value="kg">kg</option>
+                                        <option value="dozen">dozen</option>
+                                        <option value="litre">litre</option>
+                                        <option value="crate">crate</option>
+                                        <option value="bag">bag</option>
+                                        <option value="piece">piece</option>
+                                    </select>
+                                </div>
+ 
+                                <div class="col-md-4">
+                                    <label for="listingPrice" class="form-label">Price per unit ($)</label>
+                                    <input type="number" class="form-control" id="listingPrice" name="listingPrice" placeholder="e.g 0.80" min="0" step="0.01">
+                                    <small class="field_error listingPriceError"></small>
+                                </div>
+ 
+                                <div class="col-md-6">
+                                    <label for="listingLocation" class="form-label">Location</label>
+                                    <input type="text" class="form-control" id="listingLocation" name="listingLocation" placeholder="City/Region">
+                                    <small class="field_error listingLocationError"></small>
+                                </div>
+ 
+                                <div class="col-md-6">
+                                    <label for="listingDate" class="form-label">Available from</label>
+                                    <input type="date" class="form-control" id="listingDate" name="listingDate">
+                                    <small class="field_error listingDateError"></small>
+                                </div>
+ 
+                                <div class="col-12">
+                                    <label class="form-label d-block">How will buyers get it?</label>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="listingDelivery" id="deliveryPickup" value="pickup">
+                                        <label class="form-check-label" for="deliveryPickup">Pickup only</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="listingDelivery" id="deliveryDeliver" value="delivery">
+                                        <label class="form-check-label" for="deliveryDeliver">I deliver</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="listingDelivery" id="deliveryBoth" value="both">
+                                        <label class="form-check-label" for="deliveryBoth">Both</label>
+                                    </div>
+                                    <small class="field_error listingDeliveryError"></small>
+                                </div>
+ 
+                                <div class="col-12">
+                                    <label for="listingDescription" class="form-label">Description</label>
+                                    <textarea class="form-control" id="listingDescription" name="listingDescription" rows="4" placeholder="Describe your produce: variety, quality, how it was grown..."></textarea>
+                                    <small class="field_error listingDescriptionError"></small>
+                                </div>
+ 
+                                <div class="col-12">
+                                    <label for="listingImage" class="form-label">Photo</label>
+                                    <div class="upload_box">
+                                        <i class="bi bi-cloud-arrow-up"></i>
+                                        <div>Add a photo of your produce</div>
+                                        <input type="file" class="form-control" id="listingImage" name="listingImage" accept="image/*">
+                                    </div>
+                                    <small class="field_error listingImageError"></small>
+                                </div>
+ 
+                                <div class="col-12 d-flex gap-2 flex-wrap">
+                                    <button type="submit" class="btn btn-success fw-bold px-4">Publish listing</button>
+                                    <button type="reset" class="btn btn-outline-secondary">Clear form</button>
+                                </div>
+                                <small class="listingSuccess" style="color: rgb(85,145,85); font-weight: bold;"></small>
+ 
+                            </div>
+                        </form>
+                    </div>
+                </div>
+ 
+                
+                <div class="tab-pane fade" id="pane-orders" role="tabpanel" aria-labelledby="tab-orders" tabindex="0">
+ 
+                    <div class="dash_head">
+                        <div>
+                            <h4>Order requests</h4>
+                            <small>Buyers who want to purchase from you</small>
+                        </div>
+                    </div>
+ 
+                    <div id="ordersList">
+ 
+                        <div class="dash_card order_item" data-order-id="1">
+                            <div class="chat_avatar">FM</div>
+                            <div class="order_main">
+                                <h6>Tomatoes &middot; 50kg</h6>
+                                <small>Fresh Mart Retail (Retailer) &middot; Delivery &middot; 2 hours ago</small>
+                            </div>
+                            <span class="status_pill st_low">Pending</span>
+                            <div class="order_actions">
+                                <button class="btn btn-success btn-sm" type="button" data-action="accept">Accept</button>
+                                <button class="btn btn-outline-danger btn-sm" type="button" data-action="decline">Decline</button>
+                                <button class="btn btn-outline-success btn-sm" type="button" data-goto="pane-messages"><i class="bi bi-chat-dots"></i></button>
+                            </div>
+                        </div>
+ 
+                        <div class="dash_card order_item" data-order-id="2">
+                            <div class="chat_avatar">BG</div>
+                            <div class="order_main">
+                                <h6>Sweet corn &middot; 300 ears</h6>
+                                <small>BigGrocer Wholesale (Wholesaler) &middot; Pickup &middot; yesterday</small>
+                            </div>
+                            <span class="status_pill st_low">Pending</span>
+                            <div class="order_actions">
+                                <button class="btn btn-success btn-sm" type="button" data-action="accept">Accept</button>
+                                <button class="btn btn-outline-danger btn-sm" type="button" data-action="decline">Decline</button>
+                                <button class="btn btn-outline-success btn-sm" type="button" data-goto="pane-messages"><i class="bi bi-chat-dots"></i></button>
+                            </div>
+                        </div>
+ 
+                        <div class="dash_card order_item" data-order-id="3">
+                            <div class="chat_avatar">CM</div>
+                            <div class="order_main">
+                                <h6>Free-range eggs &middot; 20 dozen</h6>
+                                <small>Corner Market (Retailer) &middot; Delivery &middot; 2 days ago</small>
+                            </div>
+                            <span class="status_pill st_active">Accepted</span>
+                            <div class="order_actions">
+                                <button class="btn btn-primary btn-sm" type="button" data-action="delivered">Mark delivered</button>
+                                <button class="btn btn-outline-success btn-sm" type="button" data-goto="pane-messages"><i class="bi bi-chat-dots"></i></button>
+                            </div>
+                        </div>
+ 
+                        <div class="dash_card order_item" data-order-id="4">
+                            <div class="chat_avatar">FM</div>
+                            <div class="order_main">
+                                <h6>Goat milk &middot; 40l</h6>
+                                <small>Fresh Mart Retail (Retailer) &middot; Delivery &middot; last week</small>
+                            </div>
+                            <span class="status_pill st_blue">Delivered</span>
+                        </div>
+ 
+                    </div>
+
+                    <div id="farmerOrdersPagination" class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3 w-100">
+                        <small id="farmerOrdersCount" class="text-secondary"></small>
+
+                        <div class="d-flex gap-2">
+                            <button id="farmerOrdersPrevious" class="btn btn-outline-secondary btn-sm" type="button" disabled>
+                                Previous
+                            </button>
+                            <button id="farmerOrdersNext" class="btn btn-outline-secondary btn-sm" type="button" disabled>
+                                Next
+                            </button>
+                        </div>
+                    </div>
+ 
+                    <div class="dash_empty" id="ordersEmpty">
+                        <i class="bi bi-box-seam"></i>
+                        <h6>No order requests yet</h6>
+                        <small class="text-secondary">When a buyer requests your produce, it will show up here</small>
+                    </div>
+                </div>
+ 
+                
+                <div class="tab-pane fade" id="pane-messages" role="tabpanel" aria-labelledby="tab-messages" tabindex="0">
+ 
+                    <div class="dash_head">
+                        <div>
+                            <h4>Messages</h4>
+                            <small>Chat directly with buyers</small>
+                        </div>
+                    </div>
+ 
+                    
+                    <div class="chat_wrap row g-0">
+
+                        <div class="col-lg-4 chat_list">
+                            <div class="chat_list_head">
+                                <input type="text" class="form-control form-control-sm"
+                                    placeholder="Search buyers..." id="chatSearch">
+                            </div>
+
+                            <div class="chat_items" id="chatItems">
+                            </div>
+                        </div>
+
+                        <div class="col-lg-8 chat_panel">
+
+                            <div class="chat_panel_head">
+                                <button type="button" class="chat_back_btn" id="chatBackBtn"
+                                    aria-label="Back to buyers">
+                                    <i class="bi bi-arrow-left"></i>
+                                </button>
+                                <div class="chat_avatar">FM</div>
+                                <div>
+                                    <h6>Select a buyer</h6>
+                                    <small>Messages</small>
+                                </div>
+                            </div>
+
+                            <div class="chat_messages" id="chatMessages">
+                            </div>
+
+                            <form class="chat_input" id="chatForm">
+                                <div class="input-group">
+                                    <input type="text" class="form-control" id="chatText"
+                                        name="chatText" placeholder="Type a message...">
+                                    <button class="btn btn-success" type="submit" aria-label="Send">
+                                        <i class="bi bi-send"></i>
+                                    </button>
+                                </div>
+                            </form>
+
+                        </div>
+                    </div>
+                </div>
+ 
+                
+                <div class="tab-pane fade" id="pane-profile" role="tabpanel" aria-labelledby="tab-profile" tabindex="0">
+ 
+                    <div class="dash_head">
+                        <div>
+                            <h4>Profile &amp; delivery</h4>
+                            <small>Keep your farm details up to date</small>
+                        </div>
+                    </div>
+ 
+                    <div class="row g-3">
+                        <div class="col-lg-7">
+                            <div class="dash_card">
+                                <h6 class="card_title">Farm details</h6>
+                                <form class="dash_form" id="profileForm">
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="profileName" class="form-label">Full name</label>
+                                            <input type="text" class="form-control" id="profileName" name="profileName" value="Amaka Olukoya">
+                                            <small class="field_error profileNameError"></small>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="profileFarm" class="form-label">Farm name</label>
+                                            <input type="text" class="form-control" id="profileFarm" name="profileFarm" value="Green Hill Farm">
+                                            <small class="field_error profileFarmError"></small>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="profileEmail" class="form-label">Email</label>
+                                            <input type="email" class="form-control" id="profileEmail" name="profileEmail" value="amaka@gmail.com">
+                                            <small class="field_error profileEmailError"></small>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="profileLocation" class="form-label">Location</label>
+                                            <input type="text" class="form-control" id="profileLocation" name="profileLocation" value="Ibadan">
+                                            <small class="field_error profileLocationError"></small>
+                                        </div>
+                                        <div class="col-12">
+                                            <button type="submit" class="btn btn-success fw-bold px-4">Save changes</button>
+                                            <small class="profileSuccess ms-2" style="color: rgb(85,145,85); font-weight: bold;"></small>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+ 
+                        <div class="col-lg-5">
+                            <div class="dash_card">
+                                <h6 class="card_title">Delivery settings</h6>
+                                <form class="dash_form" id="deliveryForm">
+                                    <div class="mb-3">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="deliverySetting" id="setPickup" value="pickup">
+                                            <label class="form-check-label" for="setPickup">Pickup only</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="deliverySetting" id="setDeliver" value="delivery" checked>
+                                            <label class="form-check-label" for="setDeliver">I deliver to buyers</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="deliverySetting" id="setBoth" value="both">
+                                            <label class="form-check-label" for="setBoth">Both pickup and delivery</label>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="deliveryRadius" class="form-label">Delivery radius (km)</label>
+                                        <input type="number" class="form-control" id="deliveryRadius" name="deliveryRadius" value="30" min="0">
+                                        <small class="field_error deliveryRadiusError"></small>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="deliveryMin" class="form-label">Minimum order for delivery ($)</label>
+                                        <input type="number" class="form-control" id="deliveryMin" name="deliveryMin" value="50" min="0">
+                                        <small class="field_error deliveryMinError"></small>
+                                    </div>
+                                    <button type="submit" class="btn btn-success fw-bold px-4">Save delivery settings</button>
+                                    <small class="deliverySuccess ms-2" style="color: rgb(85,145,85); font-weight: bold;"></small>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+ 
+            </div>
+        </main>
+    </div>
+ 
+    
+    <div class="modal fade" id="deleteModal" tabindex="-1" aria-labelledby="deleteModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="deleteModalLabel">Delete this listing?</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    This will remove <strong id="deleteListingName">this listing</strong> from the marketplace. This can't be undone.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-danger" id="confirmDeleteBtn" data-bs-dismiss="modal">Yes, delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="./JS/dashboard.js"></script>
+    <script src="./JS/farmersdash.js"></script>
+</body>
+</html>
+ 

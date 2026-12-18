@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in-FarmDirect</title>
+    <link rel="shortcut icon" href="./images/farmdirect-favicon-64.png" type="image/x-icon">
+    <link rel="stylesheet" href="CSS/loginpage.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js
+    "></script>
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="./JS/helpers.js"></script>
+</head>
+
+<body>
+    <header class="site_header">
+    <nav class="navbar navbar-expand-md bg-body-tertiary">
+        <div class="container">
+
+            <a class="navbar-brand" href="./index.html">
+                <img src="./images/farmdirect-logo.png" alt="FarmDirect" class="site_logo">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto align-items-md-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./howitworks.html">How it works</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-outline-success" href="./loginpage.html">Log in</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-success" href="./getstarted.html">Get Started</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+    <section>
+        <div class="section_div">
+            <div class="logo_div" style='width:30%; margin:auto;'>
+                <img src="./images/farmdirect-logo.png" alt="" style="width:170px;">
+            </div>
+            <div>
+                <h1>
+                   Log in to your account
+                </h1>
+                <small class="login_sub">Welcome back, enter your details below</small>
+            </div>
+            
+            <div style="margin: auto; width: 90%;">
+                <form>
+                    
+ 
+                    <div class="mb-3">
+                        <label for="yourEmail" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="yourEmail" name="yourEmail" placeholder="Enter your Email">
+                        <h5 class="yourEmailError"></h5>   
+                    </div>
+ 
+                  
+ 
+                    <div class="mb-3">
+                        <label for="yourPassword" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="yourPassword" name="yourPassword" placeholder="Enter your password">
+                        <h5 class="yourPasswordError"></h5>   
+ 
+                        <div class="form_extras">
+                            <div>
+                                <input type="checkbox" id="rememberMe">
+                                <label for="rememberMe" style="font-size: 14px; font-weight: normal; color: grey;">Remember me</label>
+                            </div>
+                            <a href="#">Forgot password?</a>
+                        </div>
+                    </div>
+                
+                    <div class="btn_div">
+                        <button type="submit" class="btn btn-success px-4 py-1 fs-3 my-3 w-100" >Log in</button>
+                    </div>
+ 
+                    <div class="signup_link">
+                        Don't have an account? <a href="./getstarted.html">Get started</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <script src="./JS/loginpage.js"></script>
+</body>
+
+</html>
